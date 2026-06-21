@@ -1,0 +1,6 @@
+vivaan=("30 november 2012")
+priyansh=("15 may 2013")
+daksh=("16 july")
+print(daksh)
+print(vivaan)
+print(priyansh)
